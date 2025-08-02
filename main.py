@@ -516,7 +516,7 @@ class ResearchAgentGPT:
             Documents: {json.dumps(self.documents, indent=2)}
             
             Required Output:
-            X_AISolutions: IEEE table with columns {Tool | Country | Function | Pros | Cons}, bracketed citations
+            X_AISolutions: IEEE table with columns (Tool | Country | Function | Pros | Cons), bracketed citations
             
             Analyze AI solutions for:
             - Automated billing and coding
